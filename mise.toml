@@ -1,0 +1,6 @@
+[settings]
+lockfile = true
+
+[tools]
+awscli = "2"
+python = "3.12"
