@@ -1,0 +1,10 @@
+# Reduced extraction fixture. Platform download metadata is unnecessary for lookup.
+lockfile_version = 3
+
+[[tools.awscli]]
+version = "2.36.50"
+backend = "aqua:aws/aws-cli"
+
+[[tools.python]]
+version = "3.12.13"
+backend = "core:python"
